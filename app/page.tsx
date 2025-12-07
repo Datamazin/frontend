@@ -1,6 +1,9 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { ArrowRight, BarChart3, TrendingUp, Trophy } from "lucide-react"
 import Link from "next/link"
+import { PitchingVelocityChart } from "@/components/PitchingVelocityChart"
+import { BattingLeaderboard } from "@/components/BattingLeaderboard"
+
 
 export default function Home() {
   return (
@@ -48,33 +51,10 @@ export default function Home() {
           </CardContent>
         </Card>
 
-        <Card className="bg-gradient-to-br from-slate-800 to-slate-900 border-slate-700">
-          <CardHeader className="flex flex-row items-center justify-between pb-2">
-            <CardTitle className="text-lg font-medium">Daily HR Leader</CardTitle>
-            <TrendingUp className="h-5 w-5 text-emerald-500" />
-          </CardHeader>
-          <CardContent>
-            <div className="text-3xl font-bold text-white">48</div>
-            <p className="text-xs text-slate-400">Shohei Ohtani (LAD)</p>
-            <div className="mt-4 h-1 w-full bg-slate-700 rounded-full overflow-hidden">
-              <div className="h-full bg-emerald-500 w-[92%]"></div>
-            </div>
-          </CardContent>
-        </Card>
+        <BattingLeaderboard />
 
-        <Card className="bg-gradient-to-br from-slate-800 to-slate-900 border-slate-700">
-          <CardHeader className="flex flex-row items-center justify-between pb-2">
-            <CardTitle className="text-lg font-medium">Pitching Velocity</CardTitle>
-            <BarChart3 className="h-5 w-5 text-blue-500" />
-          </CardHeader>
-          <CardContent>
-            <div className="text-3xl font-bold text-white">103.2 mph</div>
-            <p className="text-xs text-slate-400">Jhoan Duran (MIN)</p>
-            <div className="mt-4 h-1 w-full bg-slate-700 rounded-full overflow-hidden">
-              <div className="h-full bg-blue-500 w-[95%]"></div>
-            </div>
-          </CardContent>
-        </Card>
+        <PitchingVelocityChart />
+
       </div>
     </div>
   )
